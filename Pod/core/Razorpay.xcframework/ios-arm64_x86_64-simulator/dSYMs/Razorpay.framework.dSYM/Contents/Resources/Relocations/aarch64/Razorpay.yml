@@ -1,9 +1,9 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/gaurav.bhardwaj/Documents/razorpay-ios/RazorpayIOS/DerivedData/iphonesimulator/Build/Products/Release-iphonesimulator/RazorpayWrapper/Razorpay.framework/Razorpay'
+binary-path:     '/Users/arun.singhrawat/Documents/razorpay-ios/RazorpayIOS/DerivedData/iphonesimulator/Build/Products/Release-iphonesimulator/RazorpayWrapper/Razorpay.framework/Razorpay'
 relocations:
-  - { offset: 0x6014A, size: 0x8, addend: 0x0, symName: _RazorpayVersionString, symObjAddr: 0x0, symBinAddr: 0xCA30, symSize: 0x0 }
-  - { offset: 0x6017F, size: 0x8, addend: 0x0, symName: _RazorpayVersionNumber, symObjAddr: 0x28, symBinAddr: 0xCA58, symSize: 0x0 }
+  - { offset: 0x6014A, size: 0x8, addend: 0x0, symName: _RazorpayVersionString, symObjAddr: 0x0, symBinAddr: 0xCB20, symSize: 0x0 }
+  - { offset: 0x6017F, size: 0x8, addend: 0x0, symName: _RazorpayVersionNumber, symObjAddr: 0x28, symBinAddr: 0xCB48, symSize: 0x0 }
   - { offset: 0x601BC, size: 0x8, addend: 0x0, symName: ___swift_memcpy1_1, symObjAddr: 0x0, symBinAddr: 0x11F0, symSize: 0xC }
   - { offset: 0x601D4, size: 0x8, addend: 0x0, symName: ___swift_memcpy1_1, symObjAddr: 0x0, symBinAddr: 0x11F0, symSize: 0xC }
   - { offset: 0x601E8, size: 0x8, addend: 0x0, symName: ___swift_noop_void_return, symObjAddr: 0xC, symBinAddr: 0x11FC, symSize: 0x4 }
@@ -24,7 +24,7 @@ relocations:
   - { offset: 0x604FC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A14CheckoutErrorsOSQAASQ2eeoiySbx_xtFZTW', symObjAddr: 0x20C, symBinAddr: 0x13FC, symSize: 0x18 }
   - { offset: 0x6057A, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A14CheckoutErrorsOSHAASH9hashValueSivgTW', symObjAddr: 0x224, symBinAddr: 0x1414, symSize: 0x44 }
   - { offset: 0x60640, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A14CheckoutErrorsOSHAASH4hash4intoys6HasherVz_tFTW', symObjAddr: 0x268, symBinAddr: 0x1458, symSize: 0x28 }
-  - { offset: 0x607DC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC6sharedACvpZ', symObjAddr: 0x3750, symBinAddr: 0x19B98, symSize: 0x0 }
+  - { offset: 0x607DC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC6sharedACvpZ', symObjAddr: 0x3750, symBinAddr: 0x19BB8, symSize: 0x0 }
   - { offset: 0x60B7F, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC6shared_WZ', symObjAddr: 0x0, symBinAddr: 0x14D0, symSize: 0x2C }
   - { offset: 0x60BC0, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutCfETo', symObjAddr: 0x9A8, symBinAddr: 0x1E78, symSize: 0xB8 }
   - { offset: 0x60BEF, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegateACSS_0A4Core0A8Protocol_ptFZ', symObjAddr: 0xA60, symBinAddr: 0x1F30, symSize: 0x20 }
@@ -118,97 +118,98 @@ relocations:
   - { offset: 0x61FD4, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC08standardB00A4Core08StandardB22ImplementationProtocol_pSgvgTf4d_n', symObjAddr: 0x2250, symBinAddr: 0x3720, symSize: 0x144 }
   - { offset: 0x62069, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC06customB00A4Core06CustomB22ImplementationProtocol_pSgvgTf4d_n', symObjAddr: 0x2394, symBinAddr: 0x3864, symSize: 0x214 }
   - { offset: 0x622D2, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebViewACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CtFZ', symObjAddr: 0x0, symBinAddr: 0x4BD4, symSize: 0x18 }
-  - { offset: 0x6231C, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebViewACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CtFZTo', symObjAddr: 0x18, symBinAddr: 0x4BEC, symSize: 0x88 }
-  - { offset: 0x6234E, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView6pluginACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH14UPITurboPlugin_ptFZ', symObjAddr: 0xA0, symBinAddr: 0x4C74, symSize: 0x28 }
-  - { offset: 0x6236A, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView8UIPluginACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH08UPITurboL0_ptFZ', symObjAddr: 0xDC, symBinAddr: 0x4CB0, symSize: 0x28 }
-  - { offset: 0x62386, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSSFZ', symObjAddr: 0x118, symBinAddr: 0x4CEC, symSize: 0x18 }
-  - { offset: 0x623A9, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSSFZTo', symObjAddr: 0x130, symBinAddr: 0x4D04, symSize: 0x40 }
-  - { offset: 0x623DB, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView12amazonPluginACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH020AmazonWalletPaylaterP0_ptFZ', symObjAddr: 0x170, symBinAddr: 0x4D44, symSize: 0x28 }
-  - { offset: 0x623F7, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView8ApplePayACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH0lM6Plugin_ptFZ', symObjAddr: 0x1AC, symBinAddr: 0x4D80, symSize: 0x28 }
-  - { offset: 0x62413, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CSbtKFZ', symObjAddr: 0x2A8, symBinAddr: 0x4E7C, symSize: 0x34 }
-  - { offset: 0x6243D, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CSbtKFZTo', symObjAddr: 0x2DC, symBinAddr: 0x4EB0, symSize: 0xF4 }
-  - { offset: 0x6247C, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView6plugin_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH14UPITurboPlugin_pSbtKFZ', symObjAddr: 0x3D0, symBinAddr: 0x4FA4, symSize: 0x44 }
-  - { offset: 0x6249F, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView8UIPlugin_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH08UPITurboL0_pSbtKFZ', symObjAddr: 0x444, symBinAddr: 0x5018, symSize: 0x44 }
-  - { offset: 0x624C2, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSS_SbtKFZ', symObjAddr: 0x5E8, symBinAddr: 0x51BC, symSize: 0x34 }
-  - { offset: 0x624EC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSS_SbtKFZTo', symObjAddr: 0x61C, symBinAddr: 0x51F0, symSize: 0x9C }
-  - { offset: 0x6252B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10publishUri4withySS_tKF', symObjAddr: 0x6B8, symBinAddr: 0x528C, symSize: 0x14 }
-  - { offset: 0x62555, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10publishUri4withySS_tKFTo', symObjAddr: 0x6CC, symBinAddr: 0x52A0, symSize: 0xA4 }
-  - { offset: 0x625A5, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC5closeyyF', symObjAddr: 0x770, symBinAddr: 0x5344, symSize: 0x164 }
-  - { offset: 0x625F6, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC5closeyyFTo', symObjAddr: 0x8D4, symBinAddr: 0x54A8, symSize: 0x28 }
-  - { offset: 0x62621, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11payWithCred11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctF', symObjAddr: 0x914, symBinAddr: 0x54E8, symSize: 0x280 }
-  - { offset: 0x626CE, size: 0x8, addend: 0x0, symName: '_$sSDys11AnyHashableVypGIegg_So12NSDictionaryCIeyBy_TR', symObjAddr: 0xB94, symBinAddr: 0x5768, symSize: 0x6C }
-  - { offset: 0x626E6, size: 0x8, addend: 0x0, symName: '_$sSSIegg_So8NSStringCIeyBy_TR', symObjAddr: 0xC00, symBinAddr: 0x57D4, symSize: 0x54 }
-  - { offset: 0x626FE, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11payWithCred11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctFTo', symObjAddr: 0xC54, symBinAddr: 0x5828, symSize: 0xF4 }
-  - { offset: 0x6271A, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC12getCardFlows_12withCallbackySDys11AnyHashableVypG_ySbctF', symObjAddr: 0xD48, symBinAddr: 0x591C, symSize: 0x224 }
-  - { offset: 0x627A2, size: 0x8, addend: 0x0, symName: '_$sSbIegy_10ObjectiveC8ObjCBoolVIeyBy_TR', symObjAddr: 0xF6C, symBinAddr: 0x5B40, symSize: 0x3C }
-  - { offset: 0x627C9, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC12getCardFlows_12withCallbackySDys11AnyHashableVypG_ySbctFTo', symObjAddr: 0xFA8, symBinAddr: 0x5B7C, symSize: 0x9C }
-  - { offset: 0x627FB, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardOtpData8responseyySbc_tF', symObjAddr: 0x1044, symBinAddr: 0x5C18, symSize: 0x1E0 }
-  - { offset: 0x62882, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardOtpData8responseyySbc_tFTo', symObjAddr: 0x1224, symBinAddr: 0x5DF8, symSize: 0x54 }
-  - { offset: 0x628B4, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9submitOtp3otpySS_tFZ', symObjAddr: 0x1278, symBinAddr: 0x5E4C, symSize: 0x4 }
-  - { offset: 0x628D7, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9submitOtp3otpySS_tFZTo', symObjAddr: 0x127C, symBinAddr: 0x5E50, symSize: 0x2C }
-  - { offset: 0x62909, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9resendOtp8responseyySbc_tFZ', symObjAddr: 0x12A8, symBinAddr: 0x5E7C, symSize: 0x4 }
-  - { offset: 0x6292C, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9resendOtp8responseyySbc_tFZTo', symObjAddr: 0x12AC, symBinAddr: 0x5E80, symSize: 0x54 }
-  - { offset: 0x6295E, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC18redirectToBankPageyyFZ', symObjAddr: 0x1300, symBinAddr: 0x5ED4, symSize: 0x1C }
-  - { offset: 0x62981, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC18redirectToBankPageyyFZTo', symObjAddr: 0x131C, symBinAddr: 0x5EF0, symSize: 0x1C }
-  - { offset: 0x629B3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17getPaymentMethods11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypGSg_yAJcySSctFZ', symObjAddr: 0x1338, symBinAddr: 0x5F0C, symSize: 0x4 }
-  - { offset: 0x629D6, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17getPaymentMethods11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypGSg_yAJcySSctFZTo', symObjAddr: 0x133C, symBinAddr: 0x5F10, symSize: 0xD8 }
-  - { offset: 0x62A08, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC25getRecommendedInstruments11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctFZ', symObjAddr: 0x1414, symBinAddr: 0x5FE8, symSize: 0x40 }
-  - { offset: 0x62A2B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC25getRecommendedInstruments11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctFZTo', symObjAddr: 0x1454, symBinAddr: 0x6028, symSize: 0x100 }
-  - { offset: 0x62A5D, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount06havingD2Id19withSuccessCallback010andFailureJ0ySS_ys6UInt64VcySSctFZ', symObjAddr: 0x1554, symBinAddr: 0x6128, symSize: 0x4 }
-  - { offset: 0x62A80, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount06havingD2Id19withSuccessCallback010andFailureJ0ySS_ys6UInt64VcySSctFZTo', symObjAddr: 0x1558, symBinAddr: 0x612C, symSize: 0xC8 }
-  - { offset: 0x62AB2, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount7options19withSuccessCallback010andFailureI0ySDys11AnyHashableVypG_ys6UInt64VcySSctFZ', symObjAddr: 0x1620, symBinAddr: 0x61F4, symSize: 0x40 }
-  - { offset: 0x62AD5, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount7options19withSuccessCallback010andFailureI0ySDys11AnyHashableVypG_ys6UInt64VcySSctFZTo', symObjAddr: 0x1660, symBinAddr: 0x6234, symSize: 0x100 }
-  - { offset: 0x62B07, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9authorizeyySDys11AnyHashableVypGF', symObjAddr: 0x1760, symBinAddr: 0x6334, symSize: 0x1A8 }
-  - { offset: 0x62B68, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9authorizeyySDys11AnyHashableVypGFTo', symObjAddr: 0x1908, symBinAddr: 0x64DC, symSize: 0x70 }
-  - { offset: 0x62B84, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC04openB04dictySDys11AnyHashableVypG_tFZ', symObjAddr: 0x1978, symBinAddr: 0x654C, symSize: 0x4 }
-  - { offset: 0x62BA7, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC04openB04dictySDys11AnyHashableVypG_tFZTo', symObjAddr: 0x197C, symBinAddr: 0x6550, symSize: 0x48 }
-  - { offset: 0x62BD9, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20userCancelledPaymentyyF', symObjAddr: 0x19C4, symBinAddr: 0x6598, symSize: 0x1C }
-  - { offset: 0x62BFC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20userCancelledPaymentyyFTo', symObjAddr: 0x19E0, symBinAddr: 0x65B4, symSize: 0x1C }
-  - { offset: 0x62C2F, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_9didCommitySo05WKWebD0C_So12WKNavigationCSgtFTo', symObjAddr: 0x1C10, symBinAddr: 0x67E4, symSize: 0x6C }
-  - { offset: 0x62C4B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_9didFinishySo05WKWebD0C_So12WKNavigationCSgtFTo', symObjAddr: 0x2088, symBinAddr: 0x6C5C, symSize: 0x6C }
-  - { offset: 0x62C67, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_15decidePolicyFor7handlerySo05WKWebD0C_So18WKNavigationActionCySo0jkF0VctF', symObjAddr: 0x20F4, symBinAddr: 0x6CC8, symSize: 0x1F0 }
-  - { offset: 0x62CEF, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_15decidePolicyFor7handlerySo05WKWebD0C_So18WKNavigationActionCySo0jkF0VctFTo', symObjAddr: 0x2324, symBinAddr: 0x6EBC, symSize: 0xB4 }
-  - { offset: 0x62D0B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardNetwork04fromD6NumberS2S_tF', symObjAddr: 0x23D8, symBinAddr: 0x6F70, symSize: 0x1BC }
-  - { offset: 0x62D89, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardNetwork04fromD6NumberS2S_tFTo', symObjAddr: 0x2594, symBinAddr: 0x712C, symSize: 0x84 }
-  - { offset: 0x62DA5, size: 0x8, addend: 0x0, symName: '_$sSaySDys11AnyHashableVypGGIegg_So7NSArrayCIeyBy_TR', symObjAddr: 0x262C, symBinAddr: 0x71C4, symSize: 0x68 }
-  - { offset: 0x62DBD, size: 0x8, addend: 0x0, symName: '_$sSo7NSArrayCIeyBy_SaySDys11AnyHashableVypGGIegg_TR', symObjAddr: 0x26B8, symBinAddr: 0x7250, symSize: 0x58 }
-  - { offset: 0x62DD5, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11isCardValidySbSSF', symObjAddr: 0x28B0, symBinAddr: 0x7448, symSize: 0x18C }
-  - { offset: 0x62E3B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11isCardValidySbSSFTo', symObjAddr: 0x2A3C, symBinAddr: 0x75D4, symSize: 0x68 }
-  - { offset: 0x62EC2, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10isValidVpa_19withSuccessCallback0F7FailureySS_ySDys11AnyHashableVypGcyAIctF', symObjAddr: 0x2AA4, symBinAddr: 0x763C, symSize: 0x344 }
-  - { offset: 0x63022, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10isValidVpa_19withSuccessCallback0F7FailureySS_ySDys11AnyHashableVypGcyAIctFTo', symObjAddr: 0x2DE8, symBinAddr: 0x7980, symSize: 0xE4 }
-  - { offset: 0x6303E, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20getCardNetworkLength02ofE0SiSS_tF', symObjAddr: 0x2ECC, symBinAddr: 0x7A64, symSize: 0x18C }
-  - { offset: 0x630A4, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20getCardNetworkLength02ofE0SiSS_tFTo', symObjAddr: 0x3058, symBinAddr: 0x7BF0, symSize: 0x68 }
-  - { offset: 0x630C0, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC28payWithExternalPaymentEntity7options03arreF8EntitiesySDys11AnyHashableVypG_Say0A4Core06PluginF8Delegate_pGtFZ', symObjAddr: 0x345C, symBinAddr: 0x7FF4, symSize: 0x4 }
-  - { offset: 0x630E3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC28payWithExternalPaymentEntity7options03arreF8EntitiesySDys11AnyHashableVypG_Say0A4Core06PluginF8Delegate_pGtFZTo', symObjAddr: 0x3460, symBinAddr: 0x7FF8, symSize: 0x80 }
-  - { offset: 0x63116, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10setWebViewyySo05WKWebE0CKF', symObjAddr: 0x34E0, symBinAddr: 0x8078, symSize: 0x1C }
-  - { offset: 0x63140, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10setWebViewyySo05WKWebE0CKFTo', symObjAddr: 0x34FC, symBinAddr: 0x8094, symSize: 0xA4 }
-  - { offset: 0x63181, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11setDelegateyy0A4Core0A25PaymentCompletionProtocol_pKF', symObjAddr: 0x35A0, symBinAddr: 0x8138, symSize: 0x1C }
-  - { offset: 0x631AB, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11setDelegateyy0A4Core0A25PaymentCompletionProtocol_pKFTo', symObjAddr: 0x35BC, symBinAddr: 0x8154, symSize: 0xA4 }
-  - { offset: 0x631EC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17handleRedirectionySbSSFZ', symObjAddr: 0x3660, symBinAddr: 0x81F8, symSize: 0xB8 }
-  - { offset: 0x63262, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17handleRedirectionySbSSFZTo', symObjAddr: 0x3718, symBinAddr: 0x82B0, symSize: 0xBC }
-  - { offset: 0x632BD, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0x37D4, symBinAddr: 0x836C, symSize: 0x30 }
-  - { offset: 0x632F5, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0x3804, symBinAddr: 0x839C, symSize: 0xC4 }
-  - { offset: 0x6339B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebViewACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CtFZTf4nnnd_g', symObjAddr: 0x3A00, symBinAddr: 0x8598, symSize: 0x1AC }
-  - { offset: 0x6340C, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSSFZTf4nd_g', symObjAddr: 0x3D9C, symBinAddr: 0x8934, symSize: 0x194 }
-  - { offset: 0x6345D, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CSbtKFZTf4nnndd_g', symObjAddr: 0x3F30, symBinAddr: 0x8AC8, symSize: 0x158 }
-  - { offset: 0x634EF, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSS_SbtKFZTf4ndd_g', symObjAddr: 0x4224, symBinAddr: 0x8DBC, symSize: 0x140 }
-  - { offset: 0x63561, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10publishUri4withySS_tKFTf4nd_n', symObjAddr: 0x4364, symBinAddr: 0x8EFC, symSize: 0x198 }
-  - { offset: 0x635B8, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x4590, symBinAddr: 0x9094, symSize: 0x10 }
-  - { offset: 0x635CC, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x45A0, symBinAddr: 0x90A4, symSize: 0x8 }
-  - { offset: 0x635EB, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC12getCardFlows_12withCallbackySDys11AnyHashableVypG_ySbctF39$s10ObjectiveC8ObjCBoolVIeyBy_SbIegy_TR0K1C0mN0VIeyBy_Tf1ncn_nTf4nng_n', symObjAddr: 0x45A8, symBinAddr: 0x90AC, symSize: 0x258 }
-  - { offset: 0x63686, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardOtpData8responseyySbc_tF39$s10ObjectiveC8ObjCBoolVIeyBy_SbIegy_TR0I1C0kL0VIeyBy_Tf1cn_nTf4ng_n', symObjAddr: 0x4800, symBinAddr: 0x9304, symSize: 0x220 }
-  - { offset: 0x63711, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9submitOtp3otpySS_tFZTf4nd_n', symObjAddr: 0x4A20, symBinAddr: 0x9524, symSize: 0x19C }
-  - { offset: 0x63762, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9resendOtp8responseyySbc_tFZTf4nd_n', symObjAddr: 0x4BBC, symBinAddr: 0x96C0, symSize: 0x1DC }
-  - { offset: 0x637B3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17getPaymentMethods11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypGSg_yAJcySSctFZTf4nnnd_n', symObjAddr: 0x4D98, symBinAddr: 0x989C, symSize: 0x2AC }
-  - { offset: 0x63866, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount06havingD2Id19withSuccessCallback010andFailureJ0ySS_ys6UInt64VcySSctFZTf4nnnd_n', symObjAddr: 0x5044, symBinAddr: 0x9B48, symSize: 0x28C }
-  - { offset: 0x63919, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC04openB04dictySDys11AnyHashableVypG_tFZTf4nd_n', symObjAddr: 0x5570, symBinAddr: 0xA074, symSize: 0x1B0 }
-  - { offset: 0x6396A, size: 0x8, addend: 0x0, symName: '_$s10Foundation3URLVSgWOb', symObjAddr: 0x5898, symBinAddr: 0xA39C, symSize: 0x50 }
-  - { offset: 0x6397E, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC28payWithExternalPaymentEntity7options03arreF8EntitiesySDys11AnyHashableVypG_Say0A4Core06PluginF8Delegate_pGtFZTf4nnd_n', symObjAddr: 0x5A58, symBinAddr: 0xA55C, symSize: 0x1E4 }
-  - { offset: 0x639E4, size: 0x8, addend: 0x0, symName: '_$sSo7NSArrayCIeyBy_SaySDys11AnyHashableVypGGIegg_TRTA', symObjAddr: 0x5DAC, symBinAddr: 0xA8B0, symSize: 0x8 }
-  - { offset: 0x639F8, size: 0x8, addend: 0x0, symName: '_$s10ObjectiveC8ObjCBoolVIeyBy_SbIegy_TRTA', symObjAddr: 0x5DBC, symBinAddr: 0xA8C0, symSize: 0x14 }
-  - { offset: 0x63A2C, size: 0x8, addend: 0x0, symName: '_$sSo24WKNavigationActionPolicyVIeyBy_ABIegy_TRTA', symObjAddr: 0x5DD0, symBinAddr: 0xA8D4, symSize: 0x10 }
-  - { offset: 0x63A55, size: 0x8, addend: 0x0, symName: '_$sypWOb', symObjAddr: 0x5EB4, symBinAddr: 0xA9B8, symSize: 0x10 }
-  - { offset: 0x63A69, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOc', symObjAddr: 0x5EC4, symBinAddr: 0xA9C8, symSize: 0x3C }
-  - { offset: 0x63A7D, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOh', symObjAddr: 0x5F00, symBinAddr: 0xAA04, symSize: 0x34 }
-  - { offset: 0x63B37, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCs11AnyHashableV_ypTt0g5Tf4g_n', symObjAddr: 0x38C8, symBinAddr: 0x8460, symSize: 0x138 }
+  - { offset: 0x62336, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebViewACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CtFZTo', symObjAddr: 0x18, symBinAddr: 0x4BEC, symSize: 0x88 }
+  - { offset: 0x62368, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView6pluginACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH14UPITurboPlugin_ptFZ', symObjAddr: 0xA0, symBinAddr: 0x4C74, symSize: 0x28 }
+  - { offset: 0x62384, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView8UIPluginACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH08UPITurboL0_ptFZ', symObjAddr: 0xDC, symBinAddr: 0x4CB0, symSize: 0x28 }
+  - { offset: 0x623A0, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSSFZ', symObjAddr: 0x118, symBinAddr: 0x4CEC, symSize: 0x18 }
+  - { offset: 0x623C3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSSFZTo', symObjAddr: 0x130, symBinAddr: 0x4D04, symSize: 0x40 }
+  - { offset: 0x623F5, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView12amazonPluginACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH020AmazonWalletPaylaterP0_ptFZ', symObjAddr: 0x170, symBinAddr: 0x4D44, symSize: 0x28 }
+  - { offset: 0x62411, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView8ApplePayACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH0lM6Plugin_ptFZ', symObjAddr: 0x1AC, symBinAddr: 0x4D80, symSize: 0x28 }
+  - { offset: 0x6242D, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CSbtKFZ', symObjAddr: 0x2A8, symBinAddr: 0x4E7C, symSize: 0x34 }
+  - { offset: 0x62457, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CSbtKFZTo', symObjAddr: 0x2DC, symBinAddr: 0x4EB0, symSize: 0xF4 }
+  - { offset: 0x62496, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView6plugin_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH14UPITurboPlugin_pSbtKFZ', symObjAddr: 0x3D0, symBinAddr: 0x4FA4, symSize: 0x44 }
+  - { offset: 0x624B9, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView8UIPlugin_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CAH08UPITurboL0_pSbtKFZ', symObjAddr: 0x444, symBinAddr: 0x5018, symSize: 0x44 }
+  - { offset: 0x624DC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSS_SbtKFZ', symObjAddr: 0x5E8, symBinAddr: 0x51BC, symSize: 0x34 }
+  - { offset: 0x62506, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSS_SbtKFZTo', symObjAddr: 0x61C, symBinAddr: 0x51F0, symSize: 0x9C }
+  - { offset: 0x62545, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10publishUri4withySS_tKF', symObjAddr: 0x6B8, symBinAddr: 0x528C, symSize: 0x14 }
+  - { offset: 0x6256F, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10publishUri4withySS_tKFTo', symObjAddr: 0x6CC, symBinAddr: 0x52A0, symSize: 0xA4 }
+  - { offset: 0x625BF, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC5closeyyF', symObjAddr: 0x770, symBinAddr: 0x5344, symSize: 0x164 }
+  - { offset: 0x62610, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC5closeyyFTo', symObjAddr: 0x8D4, symBinAddr: 0x54A8, symSize: 0x28 }
+  - { offset: 0x6263B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11payWithCred11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctF', symObjAddr: 0x914, symBinAddr: 0x54E8, symSize: 0x280 }
+  - { offset: 0x626E8, size: 0x8, addend: 0x0, symName: '_$sSDys11AnyHashableVypGIegg_So12NSDictionaryCIeyBy_TR', symObjAddr: 0xB94, symBinAddr: 0x5768, symSize: 0x6C }
+  - { offset: 0x62700, size: 0x8, addend: 0x0, symName: '_$sSSIegg_So8NSStringCIeyBy_TR', symObjAddr: 0xC00, symBinAddr: 0x57D4, symSize: 0x54 }
+  - { offset: 0x62718, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11payWithCred11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctFTo', symObjAddr: 0xC54, symBinAddr: 0x5828, symSize: 0xF4 }
+  - { offset: 0x62734, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC12getCardFlows_12withCallbackySDys11AnyHashableVypG_ySbctF', symObjAddr: 0xD48, symBinAddr: 0x591C, symSize: 0x224 }
+  - { offset: 0x627BC, size: 0x8, addend: 0x0, symName: '_$sSbIegy_10ObjectiveC8ObjCBoolVIeyBy_TR', symObjAddr: 0xF6C, symBinAddr: 0x5B40, symSize: 0x3C }
+  - { offset: 0x627E3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC12getCardFlows_12withCallbackySDys11AnyHashableVypG_ySbctFTo', symObjAddr: 0xFA8, symBinAddr: 0x5B7C, symSize: 0x9C }
+  - { offset: 0x62815, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardOtpData8responseyySbc_tF', symObjAddr: 0x1044, symBinAddr: 0x5C18, symSize: 0x1E0 }
+  - { offset: 0x6289C, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardOtpData8responseyySbc_tFTo', symObjAddr: 0x1224, symBinAddr: 0x5DF8, symSize: 0x54 }
+  - { offset: 0x628CE, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9submitOtp3otpySS_tFZ', symObjAddr: 0x1278, symBinAddr: 0x5E4C, symSize: 0x4 }
+  - { offset: 0x628F1, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9submitOtp3otpySS_tFZTo', symObjAddr: 0x127C, symBinAddr: 0x5E50, symSize: 0x2C }
+  - { offset: 0x62923, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9resendOtp8responseyySbc_tFZ', symObjAddr: 0x12A8, symBinAddr: 0x5E7C, symSize: 0x4 }
+  - { offset: 0x62946, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9resendOtp8responseyySbc_tFZTo', symObjAddr: 0x12AC, symBinAddr: 0x5E80, symSize: 0x54 }
+  - { offset: 0x62978, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC18redirectToBankPageyyFZ', symObjAddr: 0x1300, symBinAddr: 0x5ED4, symSize: 0x1C }
+  - { offset: 0x6299B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC18redirectToBankPageyyFZTo', symObjAddr: 0x131C, symBinAddr: 0x5EF0, symSize: 0x1C }
+  - { offset: 0x629CD, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17getPaymentMethods11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypGSg_yAJcySSctFZ', symObjAddr: 0x1338, symBinAddr: 0x5F0C, symSize: 0x4 }
+  - { offset: 0x629F0, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17getPaymentMethods11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypGSg_yAJcySSctFZTo', symObjAddr: 0x133C, symBinAddr: 0x5F10, symSize: 0xD8 }
+  - { offset: 0x62A22, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC25getRecommendedInstruments11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctFZ', symObjAddr: 0x1414, symBinAddr: 0x5FE8, symSize: 0x40 }
+  - { offset: 0x62A45, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC25getRecommendedInstruments11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypG_yAJcySSctFZTo', symObjAddr: 0x1454, symBinAddr: 0x6028, symSize: 0x100 }
+  - { offset: 0x62A77, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount06havingD2Id19withSuccessCallback010andFailureJ0ySS_ys6UInt64VcySSctFZ', symObjAddr: 0x1554, symBinAddr: 0x6128, symSize: 0x4 }
+  - { offset: 0x62A9A, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount06havingD2Id19withSuccessCallback010andFailureJ0ySS_ys6UInt64VcySSctFZTo', symObjAddr: 0x1558, symBinAddr: 0x612C, symSize: 0xC8 }
+  - { offset: 0x62ACC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount7options19withSuccessCallback010andFailureI0ySDys11AnyHashableVypG_ys6UInt64VcySSctFZ', symObjAddr: 0x1620, symBinAddr: 0x61F4, symSize: 0x40 }
+  - { offset: 0x62AEF, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount7options19withSuccessCallback010andFailureI0ySDys11AnyHashableVypG_ys6UInt64VcySSctFZTo', symObjAddr: 0x1660, symBinAddr: 0x6234, symSize: 0x100 }
+  - { offset: 0x62B21, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9authorizeyySDys11AnyHashableVypGF', symObjAddr: 0x1760, symBinAddr: 0x6334, symSize: 0x1A8 }
+  - { offset: 0x62B82, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9authorizeyySDys11AnyHashableVypGFTo', symObjAddr: 0x1908, symBinAddr: 0x64DC, symSize: 0x70 }
+  - { offset: 0x62B9E, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC04openB04dictySDys11AnyHashableVypG_tFZ', symObjAddr: 0x1978, symBinAddr: 0x654C, symSize: 0x4 }
+  - { offset: 0x62BC1, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC04openB04dictySDys11AnyHashableVypG_tFZTo', symObjAddr: 0x197C, symBinAddr: 0x6550, symSize: 0x48 }
+  - { offset: 0x62BF3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20userCancelledPaymentyyF', symObjAddr: 0x19C4, symBinAddr: 0x6598, symSize: 0x1C }
+  - { offset: 0x62C16, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20userCancelledPaymentyyFTo', symObjAddr: 0x19E0, symBinAddr: 0x65B4, symSize: 0x1C }
+  - { offset: 0x62C49, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_9didCommitySo05WKWebD0C_So12WKNavigationCSgtFTo', symObjAddr: 0x1C10, symBinAddr: 0x67E4, symSize: 0x6C }
+  - { offset: 0x62C65, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_9didFinishySo05WKWebD0C_So12WKNavigationCSgtFTo', symObjAddr: 0x2088, symBinAddr: 0x6C5C, symSize: 0x6C }
+  - { offset: 0x62C81, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_15decidePolicyFor7handlerySo05WKWebD0C_So18WKNavigationActionCySo0jkF0VctF', symObjAddr: 0x20F4, symBinAddr: 0x6CC8, symSize: 0x1F0 }
+  - { offset: 0x62D09, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC7webView_15decidePolicyFor7handlerySo05WKWebD0C_So18WKNavigationActionCySo0jkF0VctFTo', symObjAddr: 0x2324, symBinAddr: 0x6EBC, symSize: 0xB4 }
+  - { offset: 0x62D25, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardNetwork04fromD6NumberS2S_tF', symObjAddr: 0x23D8, symBinAddr: 0x6F70, symSize: 0x1BC }
+  - { offset: 0x62DA3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardNetwork04fromD6NumberS2S_tFTo', symObjAddr: 0x2594, symBinAddr: 0x712C, symSize: 0x84 }
+  - { offset: 0x62DBF, size: 0x8, addend: 0x0, symName: '_$sSaySDys11AnyHashableVypGGIegg_So7NSArrayCIeyBy_TR', symObjAddr: 0x262C, symBinAddr: 0x71C4, symSize: 0x68 }
+  - { offset: 0x62DD7, size: 0x8, addend: 0x0, symName: '_$sSo7NSArrayCIeyBy_SaySDys11AnyHashableVypGGIegg_TR', symObjAddr: 0x26B8, symBinAddr: 0x7250, symSize: 0x58 }
+  - { offset: 0x62DEF, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11isCardValidySbSSF', symObjAddr: 0x28E8, symBinAddr: 0x7480, symSize: 0x18C }
+  - { offset: 0x62E55, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11isCardValidySbSSFTo', symObjAddr: 0x2A74, symBinAddr: 0x760C, symSize: 0x68 }
+  - { offset: 0x62EDC, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10isValidVpa_19withSuccessCallback0F7FailureySS_ySDys11AnyHashableVypGcyAIctF', symObjAddr: 0x2ADC, symBinAddr: 0x7674, symSize: 0x344 }
+  - { offset: 0x6303C, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10isValidVpa_19withSuccessCallback0F7FailureySS_ySDys11AnyHashableVypGcyAIctFTo', symObjAddr: 0x2E20, symBinAddr: 0x79B8, symSize: 0xE4 }
+  - { offset: 0x63058, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20getCardNetworkLength02ofE0SiSS_tF', symObjAddr: 0x2F04, symBinAddr: 0x7A9C, symSize: 0x18C }
+  - { offset: 0x630BE, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC20getCardNetworkLength02ofE0SiSS_tFTo', symObjAddr: 0x3090, symBinAddr: 0x7C28, symSize: 0x68 }
+  - { offset: 0x630DA, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC28payWithExternalPaymentEntity7options03arreF8EntitiesySDys11AnyHashableVypG_Say0A4Core06PluginF8Delegate_pGtFZ', symObjAddr: 0x3494, symBinAddr: 0x802C, symSize: 0x4 }
+  - { offset: 0x630FD, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC28payWithExternalPaymentEntity7options03arreF8EntitiesySDys11AnyHashableVypG_Say0A4Core06PluginF8Delegate_pGtFZTo', symObjAddr: 0x3498, symBinAddr: 0x8030, symSize: 0x80 }
+  - { offset: 0x63130, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10setWebViewyySo05WKWebE0CKF', symObjAddr: 0x3518, symBinAddr: 0x80B0, symSize: 0x1C }
+  - { offset: 0x6315A, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10setWebViewyySo05WKWebE0CKFTo', symObjAddr: 0x3534, symBinAddr: 0x80CC, symSize: 0xA4 }
+  - { offset: 0x6319B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11setDelegateyy0A4Core0A25PaymentCompletionProtocol_pKF', symObjAddr: 0x35D8, symBinAddr: 0x8170, symSize: 0x1C }
+  - { offset: 0x631C5, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11setDelegateyy0A4Core0A25PaymentCompletionProtocol_pKFTo', symObjAddr: 0x35F4, symBinAddr: 0x818C, symSize: 0xA4 }
+  - { offset: 0x63206, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17handleRedirectionySbSSFZ', symObjAddr: 0x3698, symBinAddr: 0x8230, symSize: 0x4 }
+  - { offset: 0x63229, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17handleRedirectionySbSSFZTo', symObjAddr: 0x369C, symBinAddr: 0x8234, symSize: 0x38 }
+  - { offset: 0x63267, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0x36D4, symBinAddr: 0x826C, symSize: 0x30 }
+  - { offset: 0x6329F, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0x3704, symBinAddr: 0x829C, symSize: 0xC4 }
+  - { offset: 0x63345, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebViewACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CtFZTf4nnnd_g', symObjAddr: 0x3900, symBinAddr: 0x8498, symSize: 0x1AC }
+  - { offset: 0x633B6, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSSFZTf4nd_g', symObjAddr: 0x3C9C, symBinAddr: 0x8834, symSize: 0x194 }
+  - { offset: 0x63407, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKey_11andDelegate18withPaymentWebView_ACSS_0A4Core0aI18CompletionProtocol_pSo05WKWebK0CSbtKFZTf4nnndd_g', symObjAddr: 0x3E30, symBinAddr: 0x89C8, symSize: 0x158 }
+  - { offset: 0x63499, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC11initWithKeyyACSS_SbtKFZTf4ndd_g', symObjAddr: 0x4124, symBinAddr: 0x8CBC, symSize: 0x140 }
+  - { offset: 0x6350B, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC10publishUri4withySS_tKFTf4nd_n', symObjAddr: 0x4264, symBinAddr: 0x8DFC, symSize: 0x198 }
+  - { offset: 0x63562, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x4490, symBinAddr: 0x8F94, symSize: 0x10 }
+  - { offset: 0x63576, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x44A0, symBinAddr: 0x8FA4, symSize: 0x8 }
+  - { offset: 0x63595, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC12getCardFlows_12withCallbackySDys11AnyHashableVypG_ySbctF39$s10ObjectiveC8ObjCBoolVIeyBy_SbIegy_TR0K1C0mN0VIeyBy_Tf1ncn_nTf4nng_n', symObjAddr: 0x44A8, symBinAddr: 0x8FAC, symSize: 0x258 }
+  - { offset: 0x63630, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC14getCardOtpData8responseyySbc_tF39$s10ObjectiveC8ObjCBoolVIeyBy_SbIegy_TR0I1C0kL0VIeyBy_Tf1cn_nTf4ng_n', symObjAddr: 0x4700, symBinAddr: 0x9204, symSize: 0x220 }
+  - { offset: 0x636BB, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9submitOtp3otpySS_tFZTf4nd_n', symObjAddr: 0x4920, symBinAddr: 0x9424, symSize: 0x19C }
+  - { offset: 0x6370C, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC9resendOtp8responseyySbc_tFZTf4nd_n', symObjAddr: 0x4ABC, symBinAddr: 0x95C0, symSize: 0x1DC }
+  - { offset: 0x6375D, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17getPaymentMethods11withOptions0F15SuccessCallback010andFailureI0ySDys11AnyHashableVypGSg_yAJcySSctFZTf4nnnd_n', symObjAddr: 0x4C98, symBinAddr: 0x979C, symSize: 0x2AC }
+  - { offset: 0x63810, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC21getSubscriptionAmount06havingD2Id19withSuccessCallback010andFailureJ0ySS_ys6UInt64VcySSctFZTf4nnnd_n', symObjAddr: 0x4F44, symBinAddr: 0x9A48, symSize: 0x28C }
+  - { offset: 0x638C3, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC04openB04dictySDys11AnyHashableVypG_tFZTf4nd_n', symObjAddr: 0x5470, symBinAddr: 0x9F74, symSize: 0x1B0 }
+  - { offset: 0x63914, size: 0x8, addend: 0x0, symName: '_$s10Foundation3URLVSgWOb', symObjAddr: 0x5798, symBinAddr: 0xA29C, symSize: 0x50 }
+  - { offset: 0x63928, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC28payWithExternalPaymentEntity7options03arreF8EntitiesySDys11AnyHashableVypG_Say0A4Core06PluginF8Delegate_pGtFZTf4nnd_n', symObjAddr: 0x5958, symBinAddr: 0xA45C, symSize: 0x1E4 }
+  - { offset: 0x63999, size: 0x8, addend: 0x0, symName: '_$s8Razorpay0A8CheckoutC17handleRedirectionySbSSFZTf4nd_n', symObjAddr: 0x5C88, symBinAddr: 0xA78C, symSize: 0x1A4 }
+  - { offset: 0x63A0A, size: 0x8, addend: 0x0, symName: '_$sSo7NSArrayCIeyBy_SaySDys11AnyHashableVypGGIegg_TRTA', symObjAddr: 0x5E50, symBinAddr: 0xA954, symSize: 0x8 }
+  - { offset: 0x63A1E, size: 0x8, addend: 0x0, symName: '_$s10ObjectiveC8ObjCBoolVIeyBy_SbIegy_TRTA', symObjAddr: 0x5E60, symBinAddr: 0xA964, symSize: 0x14 }
+  - { offset: 0x63A52, size: 0x8, addend: 0x0, symName: '_$sSo24WKNavigationActionPolicyVIeyBy_ABIegy_TRTA', symObjAddr: 0x5E74, symBinAddr: 0xA978, symSize: 0x10 }
+  - { offset: 0x63A7B, size: 0x8, addend: 0x0, symName: '_$sypWOb', symObjAddr: 0x5F58, symBinAddr: 0xAA5C, symSize: 0x10 }
+  - { offset: 0x63A8F, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOc', symObjAddr: 0x5F68, symBinAddr: 0xAA6C, symSize: 0x3C }
+  - { offset: 0x63AA3, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOh', symObjAddr: 0x5FA4, symBinAddr: 0xAAA8, symSize: 0x34 }
+  - { offset: 0x63B5D, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCs11AnyHashableV_ypTt0g5Tf4g_n', symObjAddr: 0x37C8, symBinAddr: 0x8360, symSize: 0x138 }
 ...

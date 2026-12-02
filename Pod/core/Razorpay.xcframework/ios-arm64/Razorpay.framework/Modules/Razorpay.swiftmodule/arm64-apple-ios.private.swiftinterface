@@ -120,6 +120,7 @@ extension Razorpay.RazorpayCheckout {
   @objc final public func getCardNetwork(fromCardNumber cardNumber: Swift.String) -> Swift.String
   @objc public static func getAppsWhichSupportUpi(handler: @escaping ([[Swift.AnyHashable : Any]]) -> Swift.Void)
   @objc public static func getAppsWhichSupportUpiRecurring(handler: @escaping ([[Swift.AnyHashable : Any]]) -> Swift.Void)
+  @objc public static func getAppsWhichSupportUpiGlobal(handler: @escaping ([[Swift.AnyHashable : Any]]) -> Swift.Void)
   @objc final public func isCardValid(_ cardNumber: Swift.String) -> Swift.Bool
   @objc final public func isValidVpa(_ vpa: Swift.String, withSuccessCallback success: @escaping ([Swift.AnyHashable : Any]) -> Swift.Void, withFailure failure: @escaping ([Swift.AnyHashable : Any]) -> Swift.Void)
   @objc final public func getCardNetworkLength(ofNetwork network: Swift.String) -> Swift.Int
