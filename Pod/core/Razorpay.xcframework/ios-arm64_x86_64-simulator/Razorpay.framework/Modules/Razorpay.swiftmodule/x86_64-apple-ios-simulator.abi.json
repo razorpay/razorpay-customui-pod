@@ -4174,6 +4174,69 @@
           },
           {
             "kind": "Function",
+            "name": "getAppsWhichSupportUpiGlobal",
+            "printedName": "getAppsWhichSupportUpiGlobal(handler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([[Swift.AnyHashable : Any]]) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[[Swift.AnyHashable : Any]]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Dictionary",
+                        "printedName": "[Swift.AnyHashable : Any]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AnyHashable",
+                            "printedName": "Swift.AnyHashable",
+                            "usr": "s:s11AnyHashableV"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ProtocolComposition",
+                            "printedName": "Any"
+                          }
+                        ],
+                        "usr": "s:SD"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@Razorpay@objc(cs)RazorpayCheckout(cm)getAppsWhichSupportUpiGlobalWithHandler:",
+            "mangledName": "$s8Razorpay0A8CheckoutC28getAppsWhichSupportUpiGlobal7handleryySaySDys11AnyHashableVypGGc_tFZ",
+            "moduleName": "Razorpay",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "isCardValid",
             "printedName": "isCardValid(_:)",
             "children": [
@@ -4690,133 +4753,133 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 827,
       "length": 29,
       "value": "\"get_recommended_instruments\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 895,
       "length": 7,
       "value": "\"items\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1021,
       "length": 8,
       "value": "\"method\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1073,
       "length": 13,
       "value": "\"app_package\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1201,
       "length": 5,
       "value": "\"upi\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1244,
       "length": 6,
       "value": "\"card\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1294,
       "length": 12,
       "value": "\"netbanking\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1346,
       "length": 8,
       "value": "\"wallet\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1391,
       "length": 5,
       "value": "\"emi\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1438,
       "length": 10,
       "value": "\"paylater\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "StringLiteral",
       "offset": 1494,
       "length": 15,
       "value": "\"bank_transfer\""
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "BooleanLiteral",
       "offset": 6819,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "BooleanLiteral",
       "offset": 7358,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "BooleanLiteral",
       "offset": 7952,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper.swift",
       "kind": "BooleanLiteral",
       "offset": 8625,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
       "kind": "BooleanLiteral",
       "offset": 4235,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
       "kind": "BooleanLiteral",
       "offset": 4801,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
       "kind": "BooleanLiteral",
       "offset": 5480,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/gaurav.bhardwaj\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
+      "filePath": "\/Users\/arun.singhrawat\/Documents\/razorpay-ios\/RazorpayIOS\/RazorpayWrapper\/RazorpayWrapper+Extension.swift",
       "kind": "BooleanLiteral",
       "offset": 5969,
       "length": 4,
