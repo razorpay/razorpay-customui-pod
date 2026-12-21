@@ -6,123 +6,111 @@
 	<dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Headers/RazorpayApplePay-Swift.h</key>
 		<data>
-		9uPQwR8/rADvfvAiif9CPw4yvoY=
+		7dXQ7OrE5/m8DQJV7MupVR+Vx7I=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/Info.plist</key>
 		<data>
-		ivdMepGJEAlsahJt6qYSN2aX+aM=
+		1zYXxINjYObjOzqgJvgIFmvjMUk=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		6Dh15m4x25zhci1O0Nz6uX+QDss=
+		8BCbgmkSZ49aF7hhuhyHr83rGc4=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		V9aZE8tKe08LDPWl7h6gu7E5tto=
+		nDsJ7fZzF/XZ7V/Qs1YSQMi2WQo=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		95SCP0SGTLS1yaZYyAXAVSXkaJk=
+		KYx4gi6fverYAQw5Hl8gMKjel3E=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		sBgKpVIVfRJHdVOvlIOMd8Humt8=
+		kwCkDCnBFClrz2MQ0q7sb95XTxQ=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		95SCP0SGTLS1yaZYyAXAVSXkaJk=
+		KYx4gi6fverYAQw5Hl8gMKjel3E=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/module.modulemap</key>
 		<data>
-		ZRkj4VG5jKWzltea/yujYzwhQjQ=
+		W1WYSfYaxIvBTJVy0jWDZPqLRLc=
 		</data>
 		<key>ios-arm64/RazorpayApplePay.framework/RazorpayApplePay</key>
 		<data>
-		eVWJfQYy4xCNLnUOgZTeVW5OagU=
+		ypO8UN8nIylcnId08xdU8sqJVU8=
 		</data>
 		<key>ios-arm64/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		4tAe4Jg7fb9LoyNnlVMxo9aSGo8=
+		uV9JRPeN/6u+bJgDXlcxAWYxbUU=
 		</data>
 		<key>ios-arm64/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/DWARF/RazorpayApplePay</key>
 		<data>
-		TllWlvmURFVC7+3/a7vCcPs4pf0=
-		</data>
-		<key>ios-arm64/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayApplePay.yml</key>
-		<data>
-		no5rVLfKOr4RkAq/TUtk/5BxBF0=
+		o9RE0t/I8XrbUjq7bh3InmU78pM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Headers/RazorpayApplePay-Swift.h</key>
 		<data>
-		dgdCXXOkM6IPrNmQwSU2g54bZoM=
+		I5K0qaZYNuZjHGfgApr8MUmhgiw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Info.plist</key>
 		<data>
-		6ahwSoduh6m0xgo+Zz/2p9vd3bs=
+		5XbC7GZyo9KP4FzZBGB0H7Yruho=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		1lwQALnJBuPfPShzQPCNINMvaAY=
+		+BCj2zRdKlb32nC5flfHokxTWaY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		aCKTXS+Nrdc5oDaPcwFWhEffsEk=
+		HeUaXG/gwSKYcDj5mc0f5N4NPCE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		V9aZE8tKe08LDPWl7h6gu7E5tto=
+		nDsJ7fZzF/XZ7V/Qs1YSQMi2WQo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		GSf3CfUWGw875/1PqtRrRkzC4KQ=
+		2CJbtGo68M5ShCD1zB2wusfZiEE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		pukuJVELVFufReLWvLNEZNjGNZ8=
+		9itfmB2tZE6qRcT5Kqb70D3hpPM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		GSf3CfUWGw875/1PqtRrRkzC4KQ=
+		2CJbtGo68M5ShCD1zB2wusfZiEE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		V9aZE8tKe08LDPWl7h6gu7E5tto=
+		nDsJ7fZzF/XZ7V/Qs1YSQMi2WQo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		66/0aHx38CcxEFGwfPsW3HyTtRQ=
+		9m1PxFywzrLv13kuDlcuEsCelwQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		L2g/f7BEqM1CXScSZ2CWFcuJMbM=
+		+uTX0XZHXtXbCNGQ0A4yyte+isA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		66/0aHx38CcxEFGwfPsW3HyTtRQ=
+		9m1PxFywzrLv13kuDlcuEsCelwQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/module.modulemap</key>
 		<data>
-		ZRkj4VG5jKWzltea/yujYzwhQjQ=
+		W1WYSfYaxIvBTJVy0jWDZPqLRLc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/RazorpayApplePay</key>
 		<data>
-		HFKJuEz0nd6CJ5bsAoW1bWeqBfU=
+		T0j//wiJS61iRIp5n8Z+8A6XUL0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		4tAe4Jg7fb9LoyNnlVMxo9aSGo8=
+		uV9JRPeN/6u+bJgDXlcxAWYxbUU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/DWARF/RazorpayApplePay</key>
 		<data>
-		KrfnjX32N/yjeFGOcIfUI/BpIKM=
-		</data>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayApplePay.yml</key>
-		<data>
-		2B3GHb2zu2AcNjB4jDQjJlPzcjU=
-		</data>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/Relocations/x86_64/RazorpayApplePay.yml</key>
-		<data>
-		LmOxTcPAYmJmBKfWvbiTUB2zEnQ=
+		dHXp9wSA9JlEu1gdgobCvhHhWDg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -131,210 +119,189 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gsOBVaU580eBDKGKzlNBTibkgfy0qvLcaDJSjLuJ1dY=
+			WZ15C0F3V9EzyRv0k1J2hbrTHct/CXCRfh9uAcw+F2c=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eR1/Q8/g1xHgOBTbuNfhU67foK2F4AH6P69ecEmyrEw=
+			uu3qI597OfwVJArp2ZHi7xI0ECDGDOvgLwZf2e13Tqk=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ts9U34Uv/N9FTBOTyWuX7zuGSDgdJlEQh7bw09lw1v4=
+			SM8dDbPH8TPS795D1ikB1MvQ29ne43ol9bQ5K8J0mqw=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d8yoEdOacVkFg3YWrZeJD0/4F/bSzV3y5LjHYQgtY8o=
+			p4c7kT4ly1k3A5ovytlWXUYXpMhGmBU+ICJmPE4lgdU=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jQWw+Rbtzy1wYXKZtBAxTsIMO3aTNC7zutu76ahG8Ss=
+			uakVT1GJh2h457i2tezUk/Gy1SQmWyharJBzQ+HJ0pc=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3lyt4fF3mEgOG+hMIvoSF9+RViNsGVnf6DCnz7MbzTo=
+			DzSyHAPDGa58asi5fKhFy5we9NoK5D524ZNK+fCBqHw=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jQWw+Rbtzy1wYXKZtBAxTsIMO3aTNC7zutu76ahG8Ss=
+			uakVT1GJh2h457i2tezUk/Gy1SQmWyharJBzQ+HJ0pc=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UC4hvNkd5hJZdog0KSV5g1ITcC30o+uHTPTintrNTvg=
+			BeKU2NypM+6BMMK2xXLrzAT3L6Z3FGnTq9u0tkw5xg0=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayApplePay.framework/RazorpayApplePay</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ki82gHtK+ct+LzdktUK6+pDRP1INVZAHSiEmPrAtkvA=
+			+W4GXE2LXi+FLkgv7W3+0dkXao5IqrOAFav+562T3lg=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2QrqZq3RNYE6zG0kk5Ml4JrZVIGLcU6t/5VD8eNvwl4=
+			2tfzV79ypc0EKcxTzGmagr+g5LFuJvko8c0HUtIGC7Y=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/DWARF/RazorpayApplePay</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fl1lgJOvyr95e0wOsF7XVk681glnqV7WQ8QivZKFfpg=
-			</data>
-		</dict>
-		<key>ios-arm64/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayApplePay.yml</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			D/o+JnxOzUEKsESPchVjzrfxjeMmzQaaDgpIk/0WVL4=
+			aj37zYGefeNaXfU1G5rS2CCD0T9wKWDZYqSUkK1TTvs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Headers/RazorpayApplePay-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UpfktDR9qJgNgoSMpyGxO7ZoEC3NLTb28DDWoaVQaTw=
+			fJezVRpIfXN/2sy2I424R34M5QhZOe/FpwBWT1gJ3Fs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			27WSl8mTOv7A3mOTDfOcsEm6yrQOceVulZrs4X5Q/Ac=
+			DIE/4QVhM5C3M5wQfmwSaQu+vWd9jM706IItXRVnmuE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HzoJs1iL4ocabrGJ8YJOX8SPn2PYxSL5XJPc+3QgNsQ=
+			GtN5z31te07nAGsU52dZajatf7tgNE7sKggLitC6MmA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7F2a16kyjv+w/SCT9GPPSu4P258GLFjw0wygKec8orM=
+			AWGcEgu6kztngvDMocc1LpCVQ8sAFMS/ICrcs/Dz+/w=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d8yoEdOacVkFg3YWrZeJD0/4F/bSzV3y5LjHYQgtY8o=
+			p4c7kT4ly1k3A5ovytlWXUYXpMhGmBU+ICJmPE4lgdU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hS7PNLc3/a2WOUGDQoaUsKin2jEThX+hUe8f7yqJ5iY=
+			4ccUjnrlScnjSgU3bHqkkW0KBzg4nDNlvd9KUFCU224=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DwhGUAmaJ4fY0+fqclz+ZgEYpSkKIVCdROJufmzeFDU=
+			seo1Lrtpi53kFCe70MxbmjIljdLezmtDNBLlrjf1Ciw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hS7PNLc3/a2WOUGDQoaUsKin2jEThX+hUe8f7yqJ5iY=
+			4ccUjnrlScnjSgU3bHqkkW0KBzg4nDNlvd9KUFCU224=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d8yoEdOacVkFg3YWrZeJD0/4F/bSzV3y5LjHYQgtY8o=
+			p4c7kT4ly1k3A5ovytlWXUYXpMhGmBU+ICJmPE4lgdU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6kmsrtQTgfhQNKwe1ls3ns1y3Jifi5SqlMbCZOvzENg=
+			ARZRTsm1AOYu9h7qsOp/pmyaFuruW9/Iof4xKl5DzTc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+9/sdNS6ciA8dA4ChTDd6Dn0Nt1aOIwM/w7HBcn4hAA=
+			+zmZfDh5W4K+6BzGgMvRcLsskVRZm+BsfEUYrxuG3qc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/RazorpayApplePay.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6kmsrtQTgfhQNKwe1ls3ns1y3Jifi5SqlMbCZOvzENg=
+			ARZRTsm1AOYu9h7qsOp/pmyaFuruW9/Iof4xKl5DzTc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UC4hvNkd5hJZdog0KSV5g1ITcC30o+uHTPTintrNTvg=
+			BeKU2NypM+6BMMK2xXLrzAT3L6Z3FGnTq9u0tkw5xg0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayApplePay.framework/RazorpayApplePay</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1yZJMXZ31dwGJ7JdQWDCgpDlEWRJhR5Rk/2CyCdfPBU=
+			BLINyAJLsgI6NEuqLTUPt0V7hOhbS4+d1dwdcrAYEZs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2QrqZq3RNYE6zG0kk5Ml4JrZVIGLcU6t/5VD8eNvwl4=
+			2tfzV79ypc0EKcxTzGmagr+g5LFuJvko8c0HUtIGC7Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/DWARF/RazorpayApplePay</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UXPs6F6HXCziwZfo6kZzT9yu0n4SsbkkYlhvkjHtGTI=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayApplePay.yml</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NmYUGO4TcQeS38cQqltMwC5FUHWk93tH2Oxx9Q6rct4=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayApplePay.framework.dSYM/Contents/Resources/Relocations/x86_64/RazorpayApplePay.yml</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			4GJuOtDScusISfE7mYP7y7OdiyJJcE0CXJPmTtA/B+8=
+			i4iNh1Vor3wL3WQ7Hba2/UuX9SlDLXUWowJEWD/TXbE=
 			</data>
 		</dict>
 	</dict>
