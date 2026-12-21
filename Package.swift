@@ -4,13 +4,13 @@
 import PackageDescription
 
 
-let packageVersion = "1.5.0-beta.6"
+let packageVersion = "2.2.6-beta.1"
 
 
 let package = Package(
     name: "RazorpayCustomUI",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
@@ -47,26 +47,22 @@ let package = Package(
 
         .binaryTarget(
             name: "Razorpay",
-            url: "https://github.com/razorpay/razorpay-customui-pod/releases/download/1.5.0-beta.6/Razorpay.xcframework.zip",
-            checksum: "a437bd68ad16b883216fcd8ac949dd03ae6206ef26a3ed81d7f4c89f1cc643aa"
+            path: "Pod/core/Razorpay.xcframework"
         ),
 
         .binaryTarget(
             name: "RazorpayCustom",
-            url: "https://github.com/razorpay/razorpay-customui-pod/releases/download/1.5.0-beta.6/RazorpayCustom.xcframework.zip",
-            checksum: "3a598e7646c48b69a6337b5bf955d157de5b8057070b62edbab40baedcedc214"
+            path: "Pod/RazorpayCustom.xcframework"
         ),
 
         .binaryTarget(
             name: "RazorpayCore",
-            url: "https://github.com/razorpay/razorpay-customui-pod/releases/download/1.5.0-beta.6/RazorpayCore.xcframework.zip",
-            checksum: "2e7681c56be2e6df4afdbf1f00ad8d636b6d5b8afcf3c398041f660978666b89"
+            path: "Pod/core/RazorpayCore.xcframework"
         ),
 
         .binaryTarget(
             name: "RazorpayApplePay",
-            url: "https://github.com/razorpay/razorpay-customui-pod/releases/download/1.5.0-beta.6/RazorpayApplePay.xcframework.zip",
-            checksum: "b48ba5deccbdb17b243d52fe6ccd90f92057b7c31a8e737c427f995f2644052e"
+            path: "Pod/RazorpayApplePay.xcframework"
         ),
     ],
     swiftLanguageVersions: [.v5]
