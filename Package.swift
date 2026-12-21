@@ -10,7 +10,7 @@ let packageVersion = "2.2.6-beta.1"
 let package = Package(
     name: "RazorpayCustomUI",
     platforms: [
-        .iOS(.v15)
+        .iOS(.v13)
     ],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
