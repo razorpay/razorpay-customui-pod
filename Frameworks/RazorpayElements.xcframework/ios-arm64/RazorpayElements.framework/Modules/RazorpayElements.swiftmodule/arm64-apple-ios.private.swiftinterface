@@ -1,14 +1,19 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-compiler-version: Apple Swift version 6.4.4 effective-5.10 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
 // swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name RazorpayElements
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
 import CommonCrypto
 import CoreFoundation
 import CoreGraphics
+import CoreLocation
 import CoreTelephony
+import CryptoKit
 import Foundation
+import ImageIO
+import MapKit
 import MetricKit
 import RazorpayCore
+import Security
 import Swift
 import SwiftUI
 import SystemConfiguration
@@ -38,8 +43,9 @@ public class TurboPluginManager {
 }
 public enum RazorpayElements {
   public static func configure(keyId: Swift::String, email: Swift::String? = nil, customerId: Swift::String? = nil, theme: RazorpayElements::RazorpayTheme? = nil)
+  public static func configure(keyId: Swift::String, email: Swift::String? = nil, customerId: Swift::String? = nil, contact: Swift::String, theme: RazorpayElements::RazorpayTheme? = nil)
   public enum PageSource : Swift::String, Swift::CaseIterable {
-    case hosted, localhost
+    case hosted
     public init?(rawValue: Swift::String)
     public typealias AllCases = [RazorpayElements::RazorpayElements.RazorpayElements::PageSource]
     public typealias RawValue = Swift::String
@@ -308,6 +314,589 @@ public struct CreateOrderRequest : Swift::Equatable {
   @available(iOS 13.0, *)
   public typealias Body = @_opaqueReturnTypeOf("$s16RazorpayElements0A12QuickBuyViewV4bodyQrvp", 0) __
 }
+public struct PaymentElementState : Swift::Equatable {
+  public let ready: Swift::Bool
+  public let complete: Swift::Bool
+  public let busy: Swift::Bool
+  public let reason: Swift::String?
+  public let invalidFields: [Swift::String]
+  public static func == (a: RazorpayElements::PaymentElementState, b: RazorpayElements::PaymentElementState) -> Swift::Bool
+}
+public struct PaymentValidationResult : Swift::Equatable {
+  public let valid: Swift::Bool
+  public let invalidFields: [Swift::String]
+  public static func == (a: RazorpayElements::PaymentValidationResult, b: RazorpayElements::PaymentValidationResult) -> Swift::Bool
+}
+public struct PaymentOperationResult : Swift::Equatable {
+  public let accepted: Swift::Bool
+  public let reason: Swift::String?
+  public static func == (a: RazorpayElements::PaymentOperationResult, b: RazorpayElements::PaymentOperationResult) -> Swift::Bool
+}
+public struct PaymentSuccess {
+  public let paymentId: Swift::String
+  public let orderId: Swift::String?
+  public let signature: Swift::String?
+}
+public struct PaymentCardChange : Swift::Equatable {
+  public let network: Swift::String?
+  public let saveCardChecked: Swift::Bool
+  public let recurringSupported: Swift::Bool?
+  public static func == (a: RazorpayElements::PaymentCardChange, b: RazorpayElements::PaymentCardChange) -> Swift::Bool
+}
+public struct PaymentFieldError : Swift::Equatable {
+  public let field: Swift::String
+  public let reason: Swift::String
+  public let description: Swift::String
+  public static func == (a: RazorpayElements::PaymentFieldError, b: RazorpayElements::PaymentFieldError) -> Swift::Bool
+}
+public struct PaymentChangeEvent : Swift::Equatable {
+  public let empty: Swift::Bool
+  public let complete: Swift::Bool
+  public let card: RazorpayElements::PaymentCardChange?
+  public let error: RazorpayElements::PaymentFieldError?
+  public static func == (a: RazorpayElements::PaymentChangeEvent, b: RazorpayElements::PaymentChangeEvent) -> Swift::Bool
+}
+@objc @_inheritsConvenienceInitializers @_Concurrency::MainActor @preconcurrency final public class RazorpayPayment : UIKit::UIView {
+  @_Concurrency::MainActor @preconcurrency final public var amount: Swift::Int {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var currency: Swift::String {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var orderId: Swift::String? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var email: Swift::String? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var contact: Swift::String? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var paymentDescription: Swift::String? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var notes: [Swift::String : Swift::String]? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var theme: RazorpayElements::PaymentTheme? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var card: RazorpayElements::CardOptions? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public func updateCard(_ options: RazorpayElements::CardOptions)
+  @_Concurrency::MainActor @preconcurrency final public var paymentState: RazorpayElements::PaymentElementState {
+    get
+  }
+  @_Concurrency::MainActor @preconcurrency final public var onReady: (() -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency final public var onChange: ((RazorpayElements::PaymentChangeEvent) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency final public var onPaymentSuccess: ((RazorpayElements::PaymentSuccess) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency final public var onPaymentError: ((RazorpayElements::ElementsError) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency final public var onValidationError: ((RazorpayElements::ElementsError) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation::CGRect)
+  @_Concurrency::MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation::NSCoder)
+  @objc deinit
+  @_Concurrency::MainActor @preconcurrency @objc override final public func didMoveToWindow()
+  @_Concurrency::MainActor @preconcurrency @objc override final public func layoutSubviews()
+  @_Concurrency::MainActor @preconcurrency @objc override final public var intrinsicContentSize: CoreFoundation::CGSize {
+    @objc get
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override final public func sizeThatFits(_ size: CoreFoundation::CGSize) -> CoreFoundation::CGSize
+  @_Concurrency::MainActor @preconcurrency @objc override final public func systemLayoutSizeFitting(_ targetSize: CoreFoundation::CGSize) -> CoreFoundation::CGSize
+  @_Concurrency::MainActor @preconcurrency @objc override final public func systemLayoutSizeFitting(_ targetSize: CoreFoundation::CGSize, withHorizontalFittingPriority horizontalFittingPriority: UIKit::UILayoutPriority, verticalFittingPriority: UIKit::UILayoutPriority) -> CoreFoundation::CGSize
+  @_Concurrency::MainActor @preconcurrency final public func unmount()
+  @_Concurrency::MainActor @preconcurrency final public func validate(completion: @escaping (RazorpayElements::PaymentValidationResult) -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency final public func pay(onPaymentInitiateCreateOrder: @escaping (@escaping (Swift::String?) -> Swift::Void) -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency final public func set(_ key: Swift::String, _ value: Any)
+  @_Concurrency::MainActor @preconcurrency final public func cancel(reason: Swift::String = "merchant_cancelled", completion: @escaping (RazorpayElements::PaymentOperationResult) -> Swift::Void)
+}
+public struct PaymentTheme : Swift::Codable, Swift::Equatable {
+  public var fontFamily: Swift::String?
+  public var fontSize: Swift::Double?
+  public var fontColor: Swift::String?
+  public var backgroundColor: Swift::String?
+  public var fillColor: Swift::String?
+  public var borderColor: Swift::String?
+  public var borderRadius: Swift::Double?
+  public init(fontFamily: Swift::String? = nil, fontSize: Swift::Double? = nil, fontColor: Swift::String? = nil, backgroundColor: Swift::String? = nil, fillColor: Swift::String? = nil, borderColor: Swift::String? = nil, borderRadius: Swift::Double? = nil)
+  public static func == (a: RazorpayElements::PaymentTheme, b: RazorpayElements::PaymentTheme) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public enum CardTemplate : Swift::String, Swift::Codable {
+  case standard, linear
+  case razorpayCompact
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public struct CardOptions : Swift::Codable, Swift::Equatable {
+  public var template: RazorpayElements::CardTemplate
+  public var appearance: RazorpayElements::CardAppearance
+  public init(template: RazorpayElements::CardTemplate = .standard, appearance: RazorpayElements::CardAppearance = CardAppearance())
+  public init(from decoder: any Swift::Decoder) throws
+  public static func == (a: RazorpayElements::CardOptions, b: RazorpayElements::CardOptions) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+public struct CardAppearance : Swift::Codable, Swift::Equatable {
+  public enum FontStyle : Swift::String, Swift::Codable {
+    case normal, italic
+    public init?(rawValue: Swift::String)
+    public typealias RawValue = Swift::String
+    public var rawValue: Swift::String {
+      get
+    }
+  }
+  public enum Weight : Swift::Int, Swift::Codable {
+    case thin, extraLight, light, regular, medium
+    case semibold, bold, extraBold, black
+    public init?(rawValue: Swift::Int)
+    public typealias RawValue = Swift::Int
+    public var rawValue: Swift::Int {
+      get
+    }
+  }
+  public struct Layout : Swift::Codable, Swift::Equatable {
+    public var verticalGap: Swift::Double?
+    public var horizontalGap: Swift::Double?
+    public var expiryGap: Swift::Double?
+    public var smallFieldWidth: Swift::Double?
+    public var cvvFirst: Swift::Bool?
+    public var nameFirst: Swift::Bool?
+    public init()
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::Layout, b: RazorpayElements::CardAppearance.RazorpayElements::Layout) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public struct Expiry : Swift::Codable, Swift::Equatable {
+    public enum Style : Swift::String, Swift::Codable {
+      case combined, split
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var style: RazorpayElements::CardAppearance.RazorpayElements::Expiry.RazorpayElements::Style?
+    public init()
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::Expiry, b: RazorpayElements::CardAppearance.RazorpayElements::Expiry) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public struct Labels : Swift::Codable, Swift::Equatable {
+    public var fontSize: Swift::Double?
+    public var fontWeight: RazorpayElements::CardAppearance.RazorpayElements::Weight?
+    public var fontStyle: RazorpayElements::CardAppearance.RazorpayElements::FontStyle?
+    public var color: Swift::String?
+    public enum Position : Swift::String, Swift::Codable {
+      case top, floating
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var position: RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::Position?
+    public enum FloatPosition : Swift::String, Swift::Codable {
+      case inside, border
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var floatPosition: RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::FloatPosition?
+    public var gap: Swift::Double?
+    public var group: Swift::String?
+    public var number: Swift::String?
+    public var expiry: Swift::String?
+    public var cvv: Swift::String?
+    public var name: Swift::String?
+    public init(position: RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::Position? = nil, floatPosition: RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::FloatPosition? = nil)
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::Labels, b: RazorpayElements::CardAppearance.RazorpayElements::Labels) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public struct Inputs : Swift::Codable, Swift::Equatable {
+    public enum InputType : Swift::String, Swift::Codable {
+      case container, lined
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var type: RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::InputType?
+    public var height: Swift::Double?
+    public var widthPercent: Swift::Double?
+    public var borderColor: Swift::String?
+    public var borderWidth: Swift::Double?
+    public var radius: Swift::Double?
+    public var paddingHorizontal: Swift::Double?
+    public var textSize: Swift::Double?
+    public var textColor: Swift::String?
+    public var background: Swift::String?
+    public var focusBorderColor: Swift::String?
+    public var disabledBackground: Swift::String?
+    public enum NumberSpacing : Swift::String, Swift::Codable {
+      case none, groups
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var numberSpacing: RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NumberSpacing?
+    public var showNetworkLogo: Swift::Bool?
+    public enum NetworkLogoPosition : Swift::String, Swift::Codable {
+      case left, right
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var networkLogoPosition: RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPosition?
+    public enum NetworkLogoPlaceholder : Swift::String, Swift::Codable {
+      case accepted, generic, none
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var networkLogoPlaceholder: RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPlaceholder?
+    public init()
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::Inputs, b: RazorpayElements::CardAppearance.RazorpayElements::Inputs) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public struct Placeholders : Swift::Codable, Swift::Equatable {
+    public var fontWeight: RazorpayElements::CardAppearance.RazorpayElements::Weight?
+    public var fontStyle: RazorpayElements::CardAppearance.RazorpayElements::FontStyle?
+    public var color: Swift::String?
+    public var number: Swift::String?
+    public var expiry: Swift::String?
+    public var month: Swift::String?
+    public var year: Swift::String?
+    public var cvv: Swift::String?
+    public var name: Swift::String?
+    public init()
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::Placeholders, b: RazorpayElements::CardAppearance.RazorpayElements::Placeholders) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public struct CvvHelp : Swift::Codable, Swift::Equatable {
+    public var visible: Swift::Bool?
+    public enum Icon : Swift::String, Swift::Codable {
+      case card, info
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var icon: RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Icon?
+    public enum Position : Swift::String, Swift::Codable {
+      case left, right, outside
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var position: RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Position?
+    public var width: Swift::Double?
+    public var outsideGap: Swift::Double?
+    public init()
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::CvvHelp, b: RazorpayElements::CardAppearance.RazorpayElements::CvvHelp) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public struct Errors : Swift::Codable, Swift::Equatable {
+    public var fontSize: Swift::Double?
+    public var fontWeight: RazorpayElements::CardAppearance.RazorpayElements::Weight?
+    public var fontStyle: RazorpayElements::CardAppearance.RazorpayElements::FontStyle?
+    public var color: Swift::String?
+    public enum Placement : Swift::String, Swift::Codable {
+      case field, summary
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var placement: RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Placement?
+    public enum Flow : Swift::String, Swift::Codable {
+      case reserve, push
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
+        get
+      }
+    }
+    public var flow: RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Flow?
+    public var gap: Swift::Double?
+    public var iconVisible: Swift::Bool?
+    public var iconSrc: Swift::String?
+    public var iconSize: Swift::Double?
+    public init()
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::Errors, b: RazorpayElements::CardAppearance.RazorpayElements::Errors) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public struct SaveCard : Swift::Codable, Swift::Equatable {
+    public var fontSize: Swift::Double?
+    public var fontWeight: RazorpayElements::CardAppearance.RazorpayElements::Weight?
+    public var fontStyle: RazorpayElements::CardAppearance.RazorpayElements::FontStyle?
+    public var color: Swift::String?
+    public var visible: Swift::Bool?
+    public var size: Swift::Double?
+    public var checkboxColor: Swift::String?
+    public init()
+    public static func == (a: RazorpayElements::CardAppearance.RazorpayElements::SaveCard, b: RazorpayElements::CardAppearance.RazorpayElements::SaveCard) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public var layout: RazorpayElements::CardAppearance.RazorpayElements::Layout
+  public var expiry: RazorpayElements::CardAppearance.RazorpayElements::Expiry
+  public var labels: RazorpayElements::CardAppearance.RazorpayElements::Labels
+  public var inputs: RazorpayElements::CardAppearance.RazorpayElements::Inputs
+  public var placeholders: RazorpayElements::CardAppearance.RazorpayElements::Placeholders
+  public var cvvHelp: RazorpayElements::CardAppearance.RazorpayElements::CvvHelp
+  public var errors: RazorpayElements::CardAppearance.RazorpayElements::Errors
+  public var saveCard: RazorpayElements::CardAppearance.RazorpayElements::SaveCard
+  public init(layout: RazorpayElements::CardAppearance.RazorpayElements::Layout = Layout(), expiry: RazorpayElements::CardAppearance.RazorpayElements::Expiry = Expiry(), labels: RazorpayElements::CardAppearance.RazorpayElements::Labels = Labels(), inputs: RazorpayElements::CardAppearance.RazorpayElements::Inputs = Inputs(), placeholders: RazorpayElements::CardAppearance.RazorpayElements::Placeholders = Placeholders(), cvvHelp: RazorpayElements::CardAppearance.RazorpayElements::CvvHelp = CvvHelp(), errors: RazorpayElements::CardAppearance.RazorpayElements::Errors = Errors(), saveCard: RazorpayElements::CardAppearance.RazorpayElements::SaveCard = SaveCard())
+  public init(from decoder: any Swift::Decoder) throws
+  public static func == (a: RazorpayElements::CardAppearance, b: RazorpayElements::CardAppearance) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+public enum AddressLayout : Swift::String, Swift::CaseIterable {
+  case homeCompact
+  case homeStacked
+  case cartCompact
+  case cartStacked
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [RazorpayElements::AddressLayout]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [RazorpayElements::AddressLayout] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum AddressElementType : Swift::String {
+  case fullAddress
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public struct AddressTheme : Swift::Encodable, Swift::Equatable {
+  public var cardBackgroundColor: Swift::String?
+  public var cardBorderColor: Swift::String?
+  public var cardRadius: Swift::Int?
+  public var tagFontColor: Swift::String?
+  public var tagFontSize: RazorpayElements::TextSize?
+  public var tagFontWeight: RazorpayElements::FontWeight?
+  public var addressFontColor: Swift::String?
+  public var addressFontSize: RazorpayElements::TextSize?
+  public var addressFontWeight: RazorpayElements::FontWeight?
+  public var deliveryInfoFontColor: Swift::String?
+  public var deliveryInfoFontSize: RazorpayElements::TextSize?
+  public var deliveryInfoFontWeight: RazorpayElements::FontWeight?
+  public var changeFontColor: Swift::String?
+  public var changeFontSize: RazorpayElements::TextSize?
+  public var changeFontWeight: RazorpayElements::FontWeight?
+  public var changeText: Swift::String?
+  public var entryButtonText: Swift::String?
+  public var entryButtonColor: Swift::String?
+  public var entryButtonRadius: Swift::Int?
+  public init()
+  public static func == (a: RazorpayElements::AddressTheme, b: RazorpayElements::AddressTheme) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency::MainActor @preconcurrency final public class RazorpayAddress : UIKit::UIView {
+  @_Concurrency::MainActor @preconcurrency final public var layout: RazorpayElements::AddressLayout? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var elementType: RazorpayElements::AddressElementType {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var showDeliveryFee: Swift::Bool {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var theme: RazorpayElements::AddressTheme {
+    get
+    set
+  }
+  @objc(setAddressCallbacks:) @_Concurrency::MainActor @preconcurrency final public func setAddressCallbacks(_ delegate: (any RazorpayElements::AddressCompletionCallbacks)?)
+  @_Concurrency::MainActor @preconcurrency weak final public var callbacks: (any RazorpayElements::AddressCallbacks)? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var onValidationError: ((RazorpayElements::ElementsError) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency convenience public init(layout: RazorpayElements::AddressLayout)
+  @_Concurrency::MainActor @preconcurrency final public var contact: Swift::String? {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var locationEnabled: Swift::Bool {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency final public var onError: ((RazorpayElements::ElementsError) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation::CGRect)
+  @_Concurrency::MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation::NSCoder)
+  @_Concurrency::MainActor @preconcurrency @objc override final public func didMoveToWindow()
+  @objc deinit
+}
+extension RazorpayElements::RazorpayAddress {
+  @_Concurrency::MainActor @preconcurrency public static func hasSavedAddress(_ contact: Swift::String, completion: @escaping (Swift::Result<RazorpayElements::AddressAvailability, RazorpayElements::ElementsError>) -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency public static func hasSavedAddress(_ contact: Swift::String) async throws -> RazorpayElements::AddressAvailability
+  @_Concurrency::MainActor @preconcurrency final public func getSelectedAddress(completion: @escaping (Swift::Result<RazorpayElements::AddressSelection?, RazorpayElements::ElementsError>) -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency final public func getSelectedAddress() async throws -> RazorpayElements::AddressSelection?
+  @_Concurrency::MainActor @preconcurrency final public func set(_ key: Swift::String, _ value: Swift::String)
+}
+public struct AddressAvailability : Swift::Decodable, Swift::Equatable {
+  public let hasSavedAddresses: Swift::Bool
+  public static func == (a: RazorpayElements::AddressAvailability, b: RazorpayElements::AddressAvailability) -> Swift::Bool
+  public init(from decoder: any Swift::Decoder) throws
+}
+@objc @objcMembers final public class AddressSelection : ObjectiveC::NSObject, Swift::Codable {
+  public enum Kind : Swift::String, Swift::Codable {
+    case location, address
+    public init?(rawValue: Swift::String)
+    public typealias RawValue = Swift::String
+    public var rawValue: Swift::String {
+      get
+    }
+  }
+  final public let type: RazorpayElements::AddressSelection.RazorpayElements::Kind
+  @objc final public let addressToken: Swift::String?
+  @objc final public let zipcode: Swift::String, city: Swift::String, stateCode: Swift::String, country: Swift::String
+  final public let latitude: Swift::Double?, longitude: Swift::Double?
+  @objc final public let shippingMethodId: Swift::String?
+  final public let shippingFee: Swift::Int?
+  final public let cod: Swift::Bool?
+  final public let codFee: Swift::Int?
+  @objc(type) final public var kindName: Swift::String {
+    @objc get
+  }
+  @objc(latitude) final public var latitudeNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc(longitude) final public var longitudeNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc(shippingFee) final public var shippingFeeNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc(cod) final public var codNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc(codFee) final public var codFeeNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc deinit
+  final public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class AddressFullSelection : ObjectiveC::NSObject {
+  @objc final public let selection: RazorpayElements::AddressSelection
+  @objc final public let fullAddress: RazorpayElements::AddressDetails
+  @objc deinit
+}
+@objc @objcMembers final public class AddressDetails : ObjectiveC::NSObject, Swift::Decodable {
+  @objc final public let tag: Swift::String?, name: Swift::String?, line1: Swift::String?, line2: Swift::String?, landmark: Swift::String?, city: Swift::String?, state: Swift::String?, zipcode: Swift::String?, country: Swift::String?
+  final public let latitude: Swift::Double?, longitude: Swift::Double?
+  @objc(latitude) final public var latitudeNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc(longitude) final public var longitudeNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc deinit
+  public init(from decoder: any Swift::Decoder) throws
+}
+@objc @objcMembers final public class AddressServiceabilityEntry : ObjectiveC::NSObject, Swift::Codable {
+  @objc final public let zipcode: Swift::String, stateCode: Swift::String, country: Swift::String
+  @objc final public let addressToken: Swift::String?
+  final public let isSelected: Swift::Bool?
+  @objc(isSelected) final public var selectedNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc deinit
+  final public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+@objc @objcMembers final public class AddressServiceabilityRequest : ObjectiveC::NSObject, Swift::Decodable {
+  @objc final public let addresses: [RazorpayElements::AddressServiceabilityEntry]
+  @objc deinit
+  public init(from decoder: any Swift::Decoder) throws
+}
+@objc @objcMembers final public class AddressShippingMethod : ObjectiveC::NSObject, Swift::Encodable {
+  @objc final public let id: Swift::String, name: Swift::String
+  @objc final public let serviceable: Swift::Bool
+  @objc final public let shippingFee: Swift::Int
+  @objc final public let methodDescription: Swift::String?
+  final public let cod: Swift::Bool?
+  final public let codFee: Swift::Int?
+  public init(id: Swift::String, name: Swift::String, serviceable: Swift::Bool, shippingFee: Swift::Int, description: Swift::String? = nil, cod: Swift::Bool? = nil, codFee: Swift::Int? = nil)
+  @objc(initWithId:name:serviceable:shippingFee:description:cod:codFee:) convenience public init(id: Swift::String, name: Swift::String, serviceable: Swift::Bool, shippingFee: Swift::Int, description: Swift::String?, codNumber: Foundation::NSNumber?, codFeeNumber: Foundation::NSNumber?)
+  @objc deinit
+  final public func encode(to encoder: any Swift::Encoder) throws
+}
+@objc @objcMembers final public class AddressServiceabilityResult : ObjectiveC::NSObject, Swift::Encodable {
+  @objc final public let zipcode: Swift::String, stateCode: Swift::String, country: Swift::String
+  @objc final public let addressToken: Swift::String?
+  @objc final public let shippingMethods: [RazorpayElements::AddressShippingMethod]
+  @objc public init(entry: RazorpayElements::AddressServiceabilityEntry, shippingMethods: [RazorpayElements::AddressShippingMethod])
+  @objc deinit
+  final public func encode(to encoder: any Swift::Encoder) throws
+}
+@objc @objcMembers final public class AddressServiceabilityResponse : ObjectiveC::NSObject, Swift::Encodable {
+  @objc final public let addresses: [RazorpayElements::AddressServiceabilityResult]
+  @objc public init(addresses: [RazorpayElements::AddressServiceabilityResult])
+  @objc deinit
+  final public func encode(to encoder: any Swift::Encoder) throws
+}
+public protocol AddressCallbacks : AnyObject {
+  func onAddressSelected(_ result: RazorpayElements::AddressSelection)
+  func isServiceable(_ request: RazorpayElements::AddressServiceabilityRequest, completion: @escaping (Swift::Result<RazorpayElements::AddressServiceabilityResponse, any Swift::Error>) -> Swift::Void)
+}
+public protocol AddressFullSelectionCallbacks : RazorpayElements::AddressCallbacks {
+  func onAddressSelected(_ result: RazorpayElements::AddressFullSelection)
+}
+public protocol AddressAsyncCallbacks : RazorpayElements::AddressCallbacks {
+  func isServiceable(_ request: RazorpayElements::AddressServiceabilityRequest) async throws -> RazorpayElements::AddressServiceabilityResponse
+}
+extension RazorpayElements::AddressAsyncCallbacks {
+  public func isServiceable(_ request: RazorpayElements::AddressServiceabilityRequest, completion: @escaping (Swift::Result<RazorpayElements::AddressServiceabilityResponse, any Swift::Error>) -> Swift::Void)
+}
+@objc public protocol AddressCompletionCallbacks {
+  @objc func onAddressSelected(_ result: RazorpayElements::AddressSelection)
+  @objc func isServiceable(_ request: RazorpayElements::AddressServiceabilityRequest, completion: @escaping (RazorpayElements::AddressServiceabilityResponse?, Foundation::NSError?) -> Swift::Void)
+}
+@objc public protocol AddressFullCompletionCallbacks : RazorpayElements::AddressCompletionCallbacks {
+  @objc(onFullAddressSelected:) func onAddressSelected(_ result: RazorpayElements::AddressFullSelection)
+}
 extension RazorpayElements::RazorpayElements.RazorpayElements::PageSource : Swift::Equatable {}
 extension RazorpayElements::RazorpayElements.RazorpayElements::PageSource : Swift::Hashable {}
 extension RazorpayElements::RazorpayElements.RazorpayElements::PageSource : Swift::RawRepresentable {}
@@ -323,3 +912,54 @@ extension RazorpayElements::QuickBuyButtonType : Swift::Hashable {}
 extension RazorpayElements::QuickBuyButtonType : Swift::RawRepresentable {}
 @available(iOS 13.0, *)
 extension RazorpayElements::RazorpayQuickBuyView : Swift::Sendable {}
+extension RazorpayElements::CardTemplate : Swift::Equatable {}
+extension RazorpayElements::CardTemplate : Swift::Hashable {}
+extension RazorpayElements::CardTemplate : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::FontStyle : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::FontStyle : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::FontStyle : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Weight : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Weight : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Weight : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Expiry.RazorpayElements::Style : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Expiry.RazorpayElements::Style : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Expiry.RazorpayElements::Style : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::Position : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::Position : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::Position : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::FloatPosition : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::FloatPosition : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Labels.RazorpayElements::FloatPosition : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::InputType : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::InputType : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::InputType : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NumberSpacing : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NumberSpacing : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NumberSpacing : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPosition : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPosition : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPosition : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPlaceholder : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPlaceholder : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Inputs.RazorpayElements::NetworkLogoPlaceholder : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Icon : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Icon : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Icon : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Position : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Position : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::CvvHelp.RazorpayElements::Position : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Placement : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Placement : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Placement : Swift::RawRepresentable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Flow : Swift::Equatable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Flow : Swift::Hashable {}
+extension RazorpayElements::CardAppearance.RazorpayElements::Errors.RazorpayElements::Flow : Swift::RawRepresentable {}
+extension RazorpayElements::AddressLayout : Swift::Equatable {}
+extension RazorpayElements::AddressLayout : Swift::Hashable {}
+extension RazorpayElements::AddressLayout : Swift::RawRepresentable {}
+extension RazorpayElements::AddressElementType : Swift::Equatable {}
+extension RazorpayElements::AddressElementType : Swift::Hashable {}
+extension RazorpayElements::AddressElementType : Swift::RawRepresentable {}
+extension RazorpayElements::AddressSelection.RazorpayElements::Kind : Swift::Equatable {}
+extension RazorpayElements::AddressSelection.RazorpayElements::Kind : Swift::Hashable {}
+extension RazorpayElements::AddressSelection.RazorpayElements::Kind : Swift::RawRepresentable {}
