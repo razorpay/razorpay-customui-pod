@@ -4,7 +4,7 @@
 import PackageDescription
 
 
-let packageVersion = "2.2.6-beta.1"
+let packageVersion = "2.2.6"
 
 
 let package = Package(
