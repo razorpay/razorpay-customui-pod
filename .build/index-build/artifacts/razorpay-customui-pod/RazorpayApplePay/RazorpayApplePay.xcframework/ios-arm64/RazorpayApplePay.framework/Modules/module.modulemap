@@ -1,3 +1,0 @@
-framework module RazorpayApplePay {
-  header "RazorpayApplePay-Swift.h"
-}
