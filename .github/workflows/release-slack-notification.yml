@@ -12,9 +12,9 @@ jobs:
         id: build-message
         run: |
             repo_name="${{ github.repository }}"
-            version="${{ github.event.release.tag_name }}"
-            release_body="${{ github.event.release.body }}"
-            release_url="${{ github.event.release.html_url }}"
+            version="${EVENT_RELEASE_TAG_NAME}"
+            release_body="${EVENT_RELEASE_BODY}"
+            release_url="${EVENT_RELEASE_HTML_URL}"
           
             # Build the message text
             message="Hey folks <!subteam^S6R84Q3J6>, a new release has been made for \`$repo_name\`.\n\nThe latest version is \`$version\`.\n\nChangelog:\n\n\`\`\`\n$release_body\n\`\`\`\n\nLink: $release_url\n\nPlease reach out to <!subteam^S0965FP82NS> for any queries on the release."
@@ -31,6 +31,10 @@ jobs:
             echo "payload<<EOF" >> $GITHUB_OUTPUT
             echo "$payload" >> $GITHUB_OUTPUT
             echo "EOF" >> $GITHUB_OUTPUT
+        env:
+          EVENT_RELEASE_TAG_NAME: ${{ github.event.release.tag_name }}
+          EVENT_RELEASE_BODY: ${{ github.event.release.body }}
+          EVENT_RELEASE_HTML_URL: ${{ github.event.release.html_url }}
       - name: Send to Slack
         uses: slackapi/slack-github-action@v2.1.1
         with:
